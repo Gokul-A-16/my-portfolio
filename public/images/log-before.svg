@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="100%" height="100%">
+  <defs>
+    <!-- Washed out, desaturated log look -->
+    <linearGradient id="logGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F525A"/>
+      <stop offset="50%" stop-color="#646870"/>
+      <stop offset="100%" stop-color="#4B4E56"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#logGrad)"/>
+  
+  <!-- Silhouette of cinematic subject with flat gray grading -->
+  <path d="M 200 450 L 320 220 L 380 200 L 440 220 L 560 450 Z" fill="#3D4046" opacity="0.85"/>
+  <circle cx="380" cy="160" r="50" fill="#3D4046" opacity="0.85"/>
+  <rect x="0" y="320" width="800" height="130" fill="#383A3F" opacity="0.9"/>
+
+  <!-- Info Overlay -->
+  <rect x="25" y="25" width="220" height="45" rx="6" fill="rgba(0,0,0,0.6)"/>
+  <text x="40" y="45" fill="#E2E8F0" font-family="monospace" font-size="13" font-weight="bold">LOG: S-LOG3 / RAW</text>
+  <text x="40" y="60" fill="#A0AEC0" font-family="monospace" font-size="10">GAMMA: S-GAMUT3.CINE</text>
+</svg>

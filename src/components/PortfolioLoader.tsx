@@ -1,0 +1,53 @@
+import React from 'react';
+
+interface PortfolioLoaderProps {
+  isLeaving: boolean;
+}
+
+export const PortfolioLoader: React.FC<PortfolioLoaderProps> = ({ isLeaving }) => (
+  <div
+    className={`portfolio-loader ${isLeaving ? 'portfolio-loader--leaving' : ''}`}
+    role="status"
+    aria-live="polite"
+    aria-label="Loading My Portfolio"
+  >
+    <video
+      className="portfolio-loader__video"
+      autoPlay
+      muted
+      loop
+      playsInline
+      preload="auto"
+      aria-hidden="true"
+    >
+      <source src="/images/portfolio-loader-background.mp4" type="video/mp4" />
+    </video>
+    <div className="portfolio-loader__video-overlay" aria-hidden="true" />
+    <div className="portfolio-loader__glow portfolio-loader__glow--amber" />
+    <div className="portfolio-loader__glow portfolio-loader__glow--cyan" />
+    <div className="portfolio-loader__timeline" aria-hidden="true">
+      <div className="portfolio-loader__timecode">00:00:12:08</div>
+      <div className="portfolio-loader__ruler"><span /><span /><span /><span /><span /><span /><span /><span /></div>
+      <div className="portfolio-loader__track portfolio-loader__track--video">
+        <span className="portfolio-loader__clip portfolio-loader__clip--one" />
+        <span className="portfolio-loader__clip portfolio-loader__clip--two" />
+        <span className="portfolio-loader__clip portfolio-loader__clip--three" />
+      </div>
+      <div className="portfolio-loader__track portfolio-loader__track--audio">
+        <span className="portfolio-loader__waveform" />
+      </div>
+      <div className="portfolio-loader__playhead"><span /></div>
+    </div>
+    <div className="portfolio-loader__content">
+      <span className="portfolio-loader__eyebrow">CREATIVE STUDIO · 2026</span>
+      <h1 className="portfolio-loader__title" aria-label="My Portfolio">
+        <span className="portfolio-loader__initial">G</span>
+        <span className="portfolio-loader__remaining">OKUL</span>
+      </h1>
+      <div className="portfolio-loader__progress" aria-hidden="true">
+        <span />
+      </div>
+      <p className="portfolio-loader__caption">Loading creative world<span className="portfolio-loader__dots">...</span></p>
+    </div>
+  </div>
+);

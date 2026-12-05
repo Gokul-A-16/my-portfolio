@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="abGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#171B26"/>
+      <stop offset="100%" stop-color="#0C0E14"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#abGrad)"/>
+  <rect x="30" y="30" width="540" height="540" rx="16" fill="none" stroke="#282F42" stroke-width="2"/>
+  
+  <!-- Film strip top and bottom -->
+  <rect x="30" y="30" width="540" height="40" fill="#11141D"/>
+  <rect x="30" y="530" width="540" height="40" fill="#11141D"/>
+  
+    <rect x="55" y="42" width="20" height="16" rx="3" fill="#282F42"/>
+    <rect x="55" y="542" width="20" height="16" rx="3" fill="#282F42"/>
+  
+    <rect x="99" y="42" width="20" height="16" rx="3" fill="#282F42"/>
+    <rect x="99" y="542" width="20" height="16" rx="3" fill="#282F42"/>
+  
+    <rect x="143" y="42" width="20" height="16" rx="3" fill="#282F42"/>
+    <rect x="143" y="542" width="20" height="16" rx="3" fill="#282F42"/>
+  
+    <rect x="187" y="42" width="20" height="16" rx="3" fill="#282F42"/>
+    <rect x="187" y="542" width="20" height="16" rx="3" fill="#282F42"/>
+  
+    <rect x="231" y="42" width="20" height="16" rx="3" fill="#282F42"/>
+    <rect x="231" y="542" width="20" height="16" rx="3" fill="#282F42"/>
+  
+    <rect x="275" y="42" width="20" height="16" rx="3" fill="#282F42"/>
+    <rect x="275" y="542" width="20" height="16" rx="3" fill="#282F42"/>
+  
+    <rect x="319" y="42" width="20" height="16" rx="3" fill="#282F42"/>
+    <rect x="319" y="542" width="20" height="16" rx="3" fill="#282F42"/>
+  
+    <rect x="363" y="42" width="20" height="16" rx="3" fill="#282F42"/>
+    <rect x="363" y="542" width="20" height="16" rx="3" fill="#282F42"/>
+  
+    <rect x="407" y="42" width="20" height="16" rx="3" fill="#282F42"/>
+    <rect x="407" y="542" width="20" height="16" rx="3" fill="#282F42"/>
+  
+    <rect x="451" y="42" width="20" height="16" rx="3" fill="#282F42"/>
+    <rect x="451" y="542" width="20" height="16" rx="3" fill="#282F42"/>
+  
+    <rect x="495" y="42" width="20" height="16" rx="3" fill="#282F42"/>
+    <rect x="495" y="542" width="20" height="16" rx="3" fill="#282F42"/>
+  
+    <rect x="539" y="42" width="20" height="16" rx="3" fill="#282F42"/>
+    <rect x="539" y="542" width="20" height="16" rx="3" fill="#282F42"/>
+  
+
+  <!-- Graphic -->
+  <g transform="translate(175, 160)">
+    <rect x="0" y="0" width="250" height="160" rx="10" fill="#11141D" stroke="#F5A623" stroke-width="2"/>
+    <!-- Timeline inside monitor -->
+    <rect x="15" y="15" width="220" height="85" rx="6" fill="#0C0E14"/>
+    <line x1="120" y1="15" x2="120" y2="100" stroke="#FF334B" stroke-width="2"/>
+    <polygon points="115,15 125,15 120,23" fill="#FF334B"/>
+    <!-- Tracks -->
+    <rect x="25" y="40" width="80" height="14" rx="2" fill="#3A86FF" opacity="0.8"/>
+    <rect x="110" y="40" width="110" height="14" rx="2" fill="#F5A623" opacity="0.8"/>
+    <rect x="25" y="60" width="140" height="12" rx="2" fill="#10B981" opacity="0.8"/>
+    <rect x="170" y="60" width="50" height="12" rx="2" fill="#9D4EDD" opacity="0.8"/>
+  </g>
+
+  <text x="300" y="400" fill="#F0F3F8" font-family="sans-serif" font-size="18" font-weight="700" text-anchor="middle">CREATIVE WORKSPACE & EDITING SUITE</text>
+  <text x="300" y="430" fill="#F5A623" font-family="sans-serif" font-size="13" font-weight="600" text-anchor="middle">ABOUT ME PHOTO PLACEHOLDER</text>
+  <text x="300" y="460" fill="#8A94B0" font-family="monospace" font-size="11" text-anchor="middle">Add file: public/images/about.jpg</text>
+</svg>

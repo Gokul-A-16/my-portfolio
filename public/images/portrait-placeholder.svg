@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 750" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#11141D"/>
+      <stop offset="50%" stop-color="#0C0E14"/>
+      <stop offset="100%" stop-color="#171B26"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F5A623"/>
+      <stop offset="100%" stop-color="#FFD166"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="rgba(245, 166, 35, 0.05)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="600" height="750" fill="url(#bgGrad)"/>
+  <rect width="600" height="750" fill="url(#grid)"/>
+
+  <!-- Camera Viewfinder Safe Margins -->
+  <rect x="40" y="40" width="520" height="670" fill="none" stroke="#282F42" stroke-width="1.5" stroke-dasharray="8 6"/>
+  <rect x="60" y="60" width="480" height="630" fill="none" stroke="#1E2332" stroke-width="1"/>
+
+  <!-- Corner Brackets -->
+  <path d="M 40 70 L 40 40 L 70 40" fill="none" stroke="#F5A623" stroke-width="3"/>
+  <path d="M 530 40 L 560 40 L 560 70" fill="none" stroke="#F5A623" stroke-width="3"/>
+  <path d="M 40 680 L 40 710 L 70 710" fill="none" stroke="#F5A623" stroke-width="3"/>
+  <path d="M 530 710 L 560 710 L 560 680" fill="none" stroke="#F5A623" stroke-width="3"/>
+
+  <!-- Center Crosshairs -->
+  <line x1="285" y1="375" x2="315" y2="375" stroke="#F5A623" stroke-width="2" opacity="0.6"/>
+  <line x1="300" y1="360" x2="300" y2="390" stroke="#F5A623" stroke-width="2" opacity="0.6"/>
+  <circle cx="300" cy="375" r="45" fill="none" stroke="#F5A623" stroke-width="1" stroke-dasharray="4 4" opacity="0.4"/>
+
+  <!-- Viewfinder Metadata -->
+  <circle cx="80" cy="80" r="6" fill="#FF334B"/>
+  <text x="96" y="85" fill="#FF334B" font-family="monospace" font-size="14" font-weight="bold">REC ● 4K 24FPS</text>
+  <text x="440" y="85" fill="#F5A623" font-family="monospace" font-size="13">ISO 800</text>
+  <text x="80" y="675" fill="#5A6585" font-family="monospace" font-size="12">SHUTTER 1/48s</text>
+  <text x="430" y="675" fill="#10B981" font-family="monospace" font-size="12">RAW 12-BIT</text>
+
+  <!-- Portrait Silhouette Graphic -->
+  <g transform="translate(180, 180)">
+    <circle cx="120" cy="90" r="65" fill="#1E2332" stroke="#3D465F" stroke-width="2"/>
+    <path d="M 30 250 C 30 180, 70 170, 120 170 C 170 170, 210 180, 210 250 Z" fill="#1E2332" stroke="#3D465F" stroke-width="2"/>
+    <!-- Headphone / Editor gear accent -->
+    <path d="M 50 85 C 50 40, 190 40, 190 85" fill="none" stroke="#F5A623" stroke-width="5" stroke-linecap="round"/>
+    <rect x="42" y="70" width="16" height="32" rx="6" fill="#F5A623"/>
+    <rect x="182" y="70" width="16" height="32" rx="6" fill="#F5A623"/>
+  </g>
+
+  <!-- Text Instructions -->
+  <text x="300" y="490" fill="#F0F3F8" font-family="sans-serif" font-size="20" font-weight="700" text-anchor="middle" letter-spacing="2">GOKUL</text>
+  <text x="300" y="520" fill="#F5A623" font-family="sans-serif" font-size="13" font-weight="600" text-anchor="middle" letter-spacing="1">YOUR PORTRAIT PHOTO HERE</text>
+  <text x="300" y="550" fill="#8A94B0" font-family="monospace" font-size="11" text-anchor="middle">Add file: public/images/portrait.jpg</text>
+  <text x="300" y="570" fill="#5A6585" font-family="sans-serif" font-size="11" text-anchor="middle">Ramco Institute of Technology · CSBS</text>
+</svg>
