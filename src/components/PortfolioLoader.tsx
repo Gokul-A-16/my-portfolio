@@ -1,27 +1,40 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 
 interface PortfolioLoaderProps {
   isLeaving: boolean;
-  onEnded: () => void;
 }
 
-export const PortfolioLoader: React.FC<PortfolioLoaderProps> = ({ isLeaving, onEnded }) => (
+const mobileVideoQuery = '(max-width: 768px)';
+
+export const PortfolioLoader: React.FC<PortfolioLoaderProps> = ({ isLeaving }) => {
+  const [isMobile, setIsMobile] = useState(() => window.matchMedia(mobileVideoQuery).matches);
+
+  useEffect(() => {
+    const mediaQuery = window.matchMedia(mobileVideoQuery);
+    const updateVideo = () => setIsMobile(mediaQuery.matches);
+
+    updateVideo();
+    mediaQuery.addEventListener('change', updateVideo);
+    return () => mediaQuery.removeEventListener('change', updateVideo);
+  }, []);
+
+  return (
   <div
     className={`portfolio-loader ${isLeaving ? 'portfolio-loader--leaving' : ''}`}
     aria-label="Portfolio introduction video"
   >
     <video
+      key={isMobile ? 'mobile-loader-video' : 'desktop-loader-video'}
       className="portfolio-loader__video"
       autoPlay
       muted
       playsInline
       preload="auto"
-      onEnded={onEnded}
       onLoadedMetadata={(event) => {
         event.currentTarget.playbackRate = 0.8;
       }}
     >
-      <source src="/images/mine.mp4" type="video/mp4" />
+      <source src={isMobile ? '/images/mine-mobile.mp4' : '/images/mine.mp4'} type="video/mp4" />
       Your browser does not support this video.
     </video>
     {false && <>
@@ -54,4 +67,5 @@ export const PortfolioLoader: React.FC<PortfolioLoaderProps> = ({ isLeaving, onE
     </div>
     </>}
   </div>
-);
+  );
+};

@@ -303,6 +303,8 @@
 .portfolio-loader {
   position: fixed;
   inset: 0;
+  width: 100vw;
+  height: 100dvh;
   z-index: 100;
   display: grid;
   place-items: center;
@@ -326,7 +328,8 @@
 
 .portfolio-loader__video {
   z-index: 0;
-  object-fit: contain;
+  object-fit: cover;
+  object-position: center;
 }
 
 .portfolio-loader__content {

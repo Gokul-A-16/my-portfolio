@@ -1,4 +1,4 @@
-import React, { useCallback, useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { About } from './components/About';
@@ -17,15 +17,20 @@ export const App: React.FC = () => {
   const [isLoading, setIsLoading] = useState(true);
   const [isLeaving, setIsLeaving] = useState(false);
 
-  const finishLoading = useCallback(() => {
-    setIsLeaving(true);
-    window.setTimeout(() => setIsLoading(false), 650);
+  useEffect(() => {
+    const finishLoading = window.setTimeout(() => setIsLeaving(true), 4200);
+    const removeLoader = window.setTimeout(() => setIsLoading(false), 4850);
+
+    return () => {
+      window.clearTimeout(finishLoading);
+      window.clearTimeout(removeLoader);
+    };
   }, []);
 
   return (
     <div className="min-h-screen bg-studio-950 text-studio-100 flex flex-col relative">
       <HolographicCursor />
-      {isLoading && <PortfolioLoader isLeaving={isLeaving} onEnded={finishLoading} />}
+      {isLoading && <PortfolioLoader isLeaving={isLeaving} />}
       <Navbar />
 
       {/* Main Page Content */}
