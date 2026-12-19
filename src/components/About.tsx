@@ -10,7 +10,7 @@ import { personalInfo } from '../data/portfolioData';
 
 export const About: React.FC = () => {
   return (
-    <section id="about" className="section-with-motion relative overflow-hidden py-24 bg-studio-900/60 border-b border-studio-800">
+    <section id="about" className="section-with-motion relative overflow-hidden py-16 sm:py-24 bg-studio-900/60 border-b border-studio-800">
       <video className="section-motion-video" autoPlay muted loop playsInline aria-hidden="true"><source src="/images/contact-background.mp4" type="video/mp4" /></video>
       <div className="section-motion-overlay" aria-hidden="true" />
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -49,11 +49,11 @@ export const About: React.FC = () => {
               </div>
 
               {/* Photo Display / Placeholder */}
-              <div className="relative aspect-video sm:aspect-square bg-studio-900 rounded-xl overflow-hidden flex items-center justify-center">
+              <div className="relative aspect-[4/5] sm:aspect-square bg-studio-900 rounded-xl overflow-hidden flex items-center justify-center">
                 <img
                   src={personalInfo.aboutPortraitPlaceholder}
                   alt="Gokul"
-                  className="w-full h-full object-cover filter contrast-105 group-hover:scale-102 transition-transform duration-500"
+                  className="w-full h-full object-cover object-top sm:object-center filter contrast-105 group-hover:scale-102 transition-transform duration-500"
                   loading="lazy"
                 />
 

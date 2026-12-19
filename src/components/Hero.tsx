@@ -40,7 +40,7 @@ export const Hero: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full relative z-10">
         
         {/* Simple portfolio header */}
-        <div className="flex flex-wrap items-center justify-between gap-3 mb-8 pb-4 border-b border-white/15 text-xs">
+          <div className="flex flex-col items-start sm:flex-row sm:items-center sm:justify-between gap-3 mb-8 pb-4 border-b border-white/15 text-xs">
           <div className="flex items-center space-x-2 text-studio-400">
             <span className="w-2.5 h-2.5 rounded-full bg-cinema-amber" />
             <span className="text-cinema-gold font-semibold uppercase tracking-[0.2em]">Gokul&apos;s Portfolio</span>
@@ -226,9 +226,9 @@ export const Hero: React.FC = () => {
         {/* Section Transition Bar / Timeline Ruler at base of Hero */}
         <div className="mt-14 pt-6 border-t border-studio-800/80">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 font-mono text-xs text-studio-500">
-            <div className="flex items-center space-x-3">
+              <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
               <span className="text-cinema-amber font-bold">TIMELINE MARKERS:</span>
-              <div className="flex items-center space-x-2">
+              <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
                 <a href="#about" className="hover:text-cinema-amber transition-colors flex items-center space-x-1">
                   <span className="text-cinema-amber">◆</span>
                   <span>About</span>

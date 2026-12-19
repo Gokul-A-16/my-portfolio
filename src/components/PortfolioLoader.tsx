@@ -2,26 +2,29 @@ import React from 'react';
 
 interface PortfolioLoaderProps {
   isLeaving: boolean;
+  onEnded: () => void;
 }
 
-export const PortfolioLoader: React.FC<PortfolioLoaderProps> = ({ isLeaving }) => (
+export const PortfolioLoader: React.FC<PortfolioLoaderProps> = ({ isLeaving, onEnded }) => (
   <div
     className={`portfolio-loader ${isLeaving ? 'portfolio-loader--leaving' : ''}`}
-    role="status"
-    aria-live="polite"
-    aria-label="Loading My Portfolio"
+    aria-label="Portfolio introduction video"
   >
     <video
       className="portfolio-loader__video"
       autoPlay
       muted
-      loop
       playsInline
       preload="auto"
-      aria-hidden="true"
+      onEnded={onEnded}
+      onLoadedMetadata={(event) => {
+        event.currentTarget.playbackRate = 0.8;
+      }}
     >
-      <source src="/images/portfolio-loader-background.mp4" type="video/mp4" />
+      <source src="/images/mine.mp4" type="video/mp4" />
+      Your browser does not support this video.
     </video>
+    {false && <>
     <div className="portfolio-loader__video-overlay" aria-hidden="true" />
     <div className="portfolio-loader__glow portfolio-loader__glow--amber" />
     <div className="portfolio-loader__glow portfolio-loader__glow--cyan" />
@@ -49,5 +52,6 @@ export const PortfolioLoader: React.FC<PortfolioLoaderProps> = ({ isLeaving }) =
       </div>
       <p className="portfolio-loader__caption">Loading creative world<span className="portfolio-loader__dots">...</span></p>
     </div>
+    </>}
   </div>
 );

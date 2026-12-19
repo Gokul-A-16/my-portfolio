@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useCallback, useState } from 'react';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { About } from './components/About';
@@ -10,27 +10,22 @@ import { AchievementsCertificates } from './components/AchievementsCertificates'
 import { PhotoGallery } from './components/PhotoGallery.tsx';
 import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
-import { PortfolioLoader } from './components/PortfolioLoader';
 import { HolographicCursor } from './components/HolographicCursor';
+import { PortfolioLoader } from './components/PortfolioLoader';
 
 export const App: React.FC = () => {
   const [isLoading, setIsLoading] = useState(true);
   const [isLeaving, setIsLeaving] = useState(false);
 
-  useEffect(() => {
-    const finishLoading = window.setTimeout(() => setIsLeaving(true), 4200);
-    const removeLoader = window.setTimeout(() => setIsLoading(false), 4850);
-
-    return () => {
-      window.clearTimeout(finishLoading);
-      window.clearTimeout(removeLoader);
-    };
+  const finishLoading = useCallback(() => {
+    setIsLeaving(true);
+    window.setTimeout(() => setIsLoading(false), 650);
   }, []);
 
   return (
     <div className="min-h-screen bg-studio-950 text-studio-100 flex flex-col relative">
       <HolographicCursor />
-      {isLoading && <PortfolioLoader isLeaving={isLeaving} />}
+      {isLoading && <PortfolioLoader isLeaving={isLeaving} onEnded={finishLoading} />}
       <Navbar />
 
       {/* Main Page Content */}
