@@ -279,27 +279,37 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  opacity: 0.09;
-  filter: saturate(0.5) contrast(1.2);
+  opacity: 0.38;
+  filter: saturate(0.72) contrast(1.15);
   pointer-events: none;
 }
 .section-motion-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, rgba(8, 10, 16, 0.94), rgba(8, 10, 16, 0.78), rgba(8, 10, 16, 0.93));
+  background: linear-gradient(90deg, rgba(8, 10, 16, 0.74), rgba(8, 10, 16, 0.54), rgba(8, 10, 16, 0.74));
   pointer-events: none;
 }
 
 /* Certificate background: intentionally cropped and subdued so the source logo stays outside the frame. */
 .certificates-motion-video {
-  opacity: 0.28;
+  opacity: 0.58;
   transform: scale(1.55);
   transform-origin: center center;
-  filter: saturate(0.72) contrast(1.1) brightness(0.9);
+  filter: saturate(0.9) contrast(1.12) brightness(0.96);
 }
 
 #achievements .section-motion-overlay {
-  background: linear-gradient(90deg, rgba(8, 10, 16, 0.72), rgba(8, 10, 16, 0.48), rgba(8, 10, 16, 0.72));
+  background: linear-gradient(90deg, rgba(8, 10, 16, 0.56), rgba(8, 10, 16, 0.30), rgba(8, 10, 16, 0.56));
+}
+
+/* The contact section uses its own video markup instead of section-motion-video. */
+#contact > video {
+  opacity: 0.62;
+  filter: saturate(0.8) contrast(1.12);
+}
+
+#contact > div[aria-hidden="true"] {
+  background: linear-gradient(135deg, rgba(7, 8, 11, 0.72), rgba(7, 8, 11, 0.46), rgba(7, 8, 11, 0.66));
 }
 
 .animate-projectSlide { animation: project-slide-in 650ms cubic-bezier(0.16, 1, 0.3, 1); }
