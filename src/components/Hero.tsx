@@ -117,9 +117,9 @@ export const Hero: React.FC = () => {
               </h1>
 
               {/* Tagline / Roles */}
-              <div className="flex items-center space-x-2 text-lg sm:text-2xl font-bold tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-cinema-amber via-cinema-gold to-white">
+              <div className="flex min-w-0 items-start space-x-2 text-lg sm:items-center sm:text-2xl font-bold tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-cinema-amber via-cinema-gold to-white">
                 <Film className="w-5 h-5 sm:w-6 sm:h-6 text-cinema-amber shrink-0" />
-                <h2>{personalInfo.tagline}</h2>
+                <h2 className="min-w-0">{personalInfo.tagline}</h2>
               </div>
             </div>
 

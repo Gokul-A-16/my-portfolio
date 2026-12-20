@@ -146,14 +146,14 @@ export const Footer: React.FC = () => {
           <div className="relative rounded-2xl bg-gradient-to-b from-studio-900 via-studio-950 to-studio-950 border border-studio-750 p-6 sm:p-8 overflow-hidden group hover:border-cinema-amber/50 transition-all duration-500">
             
             {/* Film Sprocket Perforations along top */}
-            <div className="flex justify-between items-center pb-4 mb-4 border-b border-studio-800/80 font-mono text-[11px] text-studio-400">
+            <div className="flex flex-col items-start gap-2 pb-4 mb-4 border-b border-studio-800/80 font-mono text-[11px] text-studio-400 sm:flex-row sm:items-center sm:justify-between">
               <div className="flex items-center space-x-2">
                 <Film className="w-4 h-4 text-cinema-amber" />
                 <span className="text-white font-bold tracking-widest uppercase">
                   END OF SEQUENCE // MASTER CUT 01
                 </span>
               </div>
-              <div className="flex items-center space-x-3 text-studio-500">
+              <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-studio-500">
                 <span>TC 00:04:12:18</span>
                 <span className="text-emerald-400 font-semibold">[RENDER COMPLETE]</span>
               </div>

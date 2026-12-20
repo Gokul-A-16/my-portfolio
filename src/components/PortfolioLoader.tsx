@@ -4,7 +4,9 @@ interface PortfolioLoaderProps {
   isLeaving: boolean;
 }
 
-const mobileVideoQuery = '(max-width: 768px)';
+// Keep this aligned with Tailwind's `md` breakpoint: phones get the portrait edit,
+// while tablets and larger screens retain the existing landscape intro.
+const mobileVideoQuery = '(max-width: 767px)';
 
 export const PortfolioLoader: React.FC<PortfolioLoaderProps> = ({ isLeaving }) => {
   const [isMobile, setIsMobile] = useState(() => window.matchMedia(mobileVideoQuery).matches);
@@ -34,7 +36,7 @@ export const PortfolioLoader: React.FC<PortfolioLoaderProps> = ({ isLeaving }) =
         event.currentTarget.playbackRate = 0.8;
       }}
     >
-      <source src={isMobile ? '/images/mine-mobile.mp4' : '/images/mine.mp4'} type="video/mp4" />
+      <source src={isMobile ? '/images/mine-mobile.mp4' : '/images/mine - Copy.mp4'} type="video/mp4" />
       Your browser does not support this video.
     </video>
     {false && <>

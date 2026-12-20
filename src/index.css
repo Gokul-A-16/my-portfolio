@@ -31,6 +31,12 @@
     max-width: 100%;
     overflow-x: hidden;
   }
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
 }
 
 /* Studio Monitor Safe Area Guide Lines */
@@ -567,4 +573,39 @@
   .portfolio-loader__playhead,
   .portfolio-loader__waveform,
   .portfolio-loader__clip { animation: none; }
+}
+
+/* Portrait safeguards. Desktop and tablet styling remains governed by the
+   existing Tailwind breakpoints; these only prevent narrow-screen overflow. */
+@media (max-width: 639px) {
+  .portfolio-loader__video {
+    object-position: center;
+  }
+
+  #hero {
+    min-height: auto;
+  }
+
+  #hero h1 {
+    font-size: clamp(3.25rem, 19vw, 4.5rem);
+  }
+
+  #hero h2,
+  #contact h2 {
+    overflow-wrap: anywhere;
+  }
+
+  #hero a,
+  #contact button,
+  #contact a,
+  #achievements button,
+  #projects button {
+    min-height: 2.75rem;
+  }
+
+  #projects .font-mono,
+  #achievements .font-mono,
+  footer .font-mono {
+    overflow-wrap: anywhere;
+  }
 }
